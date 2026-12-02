@@ -68,8 +68,9 @@ const imageUrl=(filename,width)=>sourceImages+filename+'?w='+width+'&q=75';
 function optimizeCovers(document){
   return document.replace(/(<img\s+)src="\/(?:images|mini)\/([A-Za-z0-9._-]+\.(?:jpe?g|png|webp))"/gi,(_,start,file)=>{
     const big=_.includes('/images/');
-    const widths=big?[384,640,828,1080,1200]:[128,256,384,640];
-    const src=imageUrl(file,big?828:256);
+    // Share a small set of derivatives across list and detail pages to limit transformation credits.
+    const widths=big?[640,1080]:[256,640];
+    const src=imageUrl(file,big?640:256);
     const srcset=widths.map(w=>imageUrl(file,w)+' '+w+'w').join(', ');
     const sizes=big?'(max-width: 600px) 90vw, (max-width: 1000px) 50vw, 512px':
       '(max-width: 520px) 25vw, (max-width: 960px) 160px, 160px';
