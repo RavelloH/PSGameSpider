@@ -6330,13 +6330,16 @@
     "img": "images/a54211b16e3dbd81ffa1b7f1adc1c0ce.jpg",
     "path": "https://store.playstation.com/zh-hans-hk/concept/10005891",
     "lang": "zh-hans-hk",
-    "fullname": "Crossfire: Sierra Squad",
+    "fullname": "Crossfire: Sierra Squad (日语, 韩语, 简体中文, 繁体中文, 英语)",
     "description": "用VR在《穿越火线》的世界里奋战！全身心体地验娱乐射击游戏的真谛吧！",
     "publisher": "Smilegate",
-    "rate": "",
+    "rate": "4.01",
     "releaseTime": "29/8/2023",
-    "platform": "",
-    "type": "射击"
+    "platform": "PS5",
+    "type": "射击",
+    "category": "制品版游戏",
+    "price": 238,
+    "priceCurrency": "HKD"
   },
   {
     "name": "TIEBREAK: Official game of the ATP and WTA",
@@ -13396,7 +13399,7 @@
     "fullname": "《泰坦之路》标准创始者包 (泰语, 日语, 韩语, 简体中文, 繁体中文, 英语)",
     "description": "恐龙在你的侏罗纪MMO沙盒冒险中茁壮成长。",
     "publisher": "ALDERON GAMES",
-    "rate": "3.87",
+    "rate": "3.86",
     "releaseTime": "27/7/2022",
     "platform": "PS4, PS5",
     "type": "角色扮演游戏",
@@ -14415,7 +14418,7 @@
     "price": 238,
     "priceCurrency": "HKD",
     "publisher": "Deep Silver",
-    "rate": "4.33",
+    "rate": "4.32",
     "releaseTime": "25/5/2021",
     "platform": "PS4, PS5",
     "type": "动作"
